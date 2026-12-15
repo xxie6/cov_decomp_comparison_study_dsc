@@ -112,10 +112,10 @@ dscout$simulate_setting <- factor(dscout$simulate_setting, levels = c('Unbalance
 
 ```{r}
 dscout <- dscout |> mutate(init = case_match(init,
-    "pt_laplace_split" ~ 'Point-Laplace EBcovMF with splitting',
+    "pt_laplace_split" ~ 'Point-Laplace',
     "codesymnmf_init" ~ 'CoDesymNMF Initialization',
-    "ebmfcov_greedy" ~ 'EBcovMF Greedy',
-    "ebmfcov_greedy_refit" ~ 'EBcovMF Greedy with refitting',
+    "ebmfcov_greedy" ~ 'Greedy EBcovMF',
+    "ebmfcov_greedy_refit" ~ 'Greedy-refit EBcovMF',
     "true_init" ~ 'True Init',
     .default = NA  # Optional: handles unexpected values
   ))
@@ -186,10 +186,10 @@ dscout2$simulate_setting <- factor(dscout2$simulate_setting, levels = c('Unbalan
 
 ```{r}
 dscout2 <- dscout2 |> mutate(init = case_match(init,
-    "pt_laplace_split" ~ 'Point-Laplace EBcovMF with splitting',
+    "pt_laplace_split" ~ 'Point-Laplace',
     "codesymnmf_init" ~ 'CoDesymNMF Initialization',
-    "ebmfcov_greedy" ~ 'EBcovMF Greedy',
-    "ebmfcov_greedy_refit" ~ 'EBcovMF Greedy with refitting',
+    "ebmfcov_greedy" ~ 'Greedy EBcovMF',
+    "ebmfcov_greedy_refit" ~ 'Greedy-refit EBcovMF',
     "true_init" ~ 'True Init',
     .default = NA  # Optional: handles unexpected values
   ))
